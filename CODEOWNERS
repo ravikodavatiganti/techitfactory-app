@@ -1,0 +1,5 @@
+# App team owns services
+services/ @YOUR_GITHUB_ORG/app-team
+
+# Platform team owns Helm charts
+charts/ @YOUR_GITHUB_ORG/platform-team
